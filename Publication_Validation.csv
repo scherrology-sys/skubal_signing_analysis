@@ -1,0 +1,13 @@
+"check","passed"
+"Bootstrap recovery",TRUE
+"Parameter intervals",TRUE
+"Bootstrap manifest",TRUE
+"Paired engine reconciliation",TRUE
+"Financial reconciliation",TRUE
+"Corrected projection seed",TRUE
+"Toronto contract cost",TRUE
+"Mets contract cost",TRUE
+"Bootstrap serialization",TRUE
+"Configuration serialization",TRUE
+"Clean-session release execution",TRUE
+"Original script integrity",TRUE
