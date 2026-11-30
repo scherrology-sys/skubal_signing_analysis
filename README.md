@@ -61,4 +61,4 @@ Historical data and external projections are sourced from FanGraphs; contract co
 
 ## Author
 
-Evan Scherr. Independent research, not affiliated with any MLB club or league. Generative AI assisted code development, methodological discussion and editing; the author directed the analysis and is responsible for its interpretation.
+Evan Scherr. Independent research, not affiliated with any MLB club or league. 
