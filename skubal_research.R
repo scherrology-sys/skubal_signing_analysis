@@ -1,6 +1,6 @@
 # ============================================================================
 # THE $450 MILLION QUESTION | Tarik Skubal contract valuation
-# Evan Scherr | Public research companion
+# Evan Scherr 
 # ============================================================================
 # Historical pitcher data: FanGraphs (https://www.fangraphs.com/)
 # Architecture: participation -> workload -> effectiveness -> discounted value.
